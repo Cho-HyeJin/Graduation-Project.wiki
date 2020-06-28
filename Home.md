@@ -100,3 +100,7 @@ At the top layer are app-based user interfaces, pet apps, etc. Second, there are
 - https://steemit.com/kr/@codingart/6-8-opencv-catface
 - https://m.blog.naver.com/PostView.nhn?blogId=einsbon&logNo=221215848541&proxyReferer=https:%2F%2Fwww.google.co.kr%2F
 - https://findnew.tistory.com/8
+
+***
+Presentation link
+-> https://youtu.be/b-Fk8uvfgO0
